@@ -1,0 +1,31 @@
+{
+  "name": "my-vibe-project",
+  "version": "1.0.0",
+  "author": "You",
+  "description": "A chill project using VibeScript",
+  "registry": "https://registry.npmjs.org",
+  "dependencies": [
+    {
+      "name": "express",
+      "spec": "^4.18.0"
+    },
+    {
+      "name": "lodash",
+      "spec": "latest"
+    },
+    {
+      "name": "my-local-pkg",
+      "spec": "file:../local-packages/my-local-pkg"
+    },
+    {
+      "name": "my-git-pkg",
+      "spec": "git+https://github.com/user/repo.git#main"
+    }
+  ],
+  "devDependencies": [
+    {
+      "name": "jest",
+      "spec": "^29.0.0"
+    }
+  ]
+}

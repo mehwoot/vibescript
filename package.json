@@ -1,0 +1,33 @@
+{
+  "name": "vibescript",
+  "version": "0.1.0",
+  "description": "The chill JavaScript dependency manager",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "vibe": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "echo 'tests coming soon'",
+    "build": "echo 'build script'"
+  },
+  "keywords": [
+    "package-manager",
+    "npm",
+    "dependencies",
+    "offline",
+    "chill"
+  ],
+  "author": "VibeScript Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "semver": "^7.5.0",
+    "node-fetch": "^3.3.0",
+    "tar": "^6.1.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
