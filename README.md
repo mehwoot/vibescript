@@ -109,6 +109,7 @@ $ vibe graph
 | Single executable | ❌ | ❌ | ❌ | ✅ |
 | Transparent conflict resolution | ❌ | ⚠️ | ⚠️ | ✅ |
 | Works everywhere | ✅ | ✅ | ✅ | ✅ |
+| Vibes | ❌ | ❌ | ❌ | 🦞✨ |
 
 ## Installation
 
