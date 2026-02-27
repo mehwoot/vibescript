@@ -1,6 +1,6 @@
 # VibeScript
 
-**The chill JavaScript dependency manager.** Fast, transparent, works offline.
+**The chill JavaScript dependency manager.** Fast, transparent, works offline. *Entirely vibe coded.*
 
 [Quick Start](#quick-start) • [Features](#features) • [Why VibeScript?](#why-vibescript) • [Install](#installation) • [Docs](#docs)
 
@@ -16,6 +16,8 @@ It ships as a single executable, `vibe`, and handles everything:
 - 🌳 **Visualize your dependency tree**
 - 💾 **Work offline** with aggressive caching
 - 🤖 **Human-readable lockfiles** (YAML, not binary)
+
+**Philosophy:** We accept any pull request as long as it's vibe coded and in good faith. If your code feels right, moves fast, and solves a real problem—we're in. No bureaucracy, just vibes.
 
 ## Quick Start
 
