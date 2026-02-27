@@ -1,24 +1,8 @@
-<p align="center">
-  <img src="https://via.placeholder.com/300x80?text=VibeScript" alt="VibeScript Logo" height="60">
-</p>
+# VibeScript
 
-<h1 align="center">VibeScript</h1>
+**The chill JavaScript dependency manager.** Fast, transparent, works offline.
 
-<p align="center">
-  <strong>The chill JavaScript dependency manager.</strong> Fast, transparent, works offline.
-</p>
-
-<p align="center">
-  <a href="#quick-start">Quick Start</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#features">Features</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#why-vibescript">Why VibeScript?</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#installation">Install</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#docs">Docs</a>
-</p>
+[Quick Start](#quick-start) • [Features](#features) • [Why VibeScript?](#why-vibescript) • [Install](#installation) • [Docs](#docs)
 
 ---
 
@@ -63,17 +47,17 @@ vibe install --offline
 
 ## Features
 
-### ⚡ **Fast Resolution**
+### ⚡ Fast Resolution
 - Parallel downloads
 - Aggressive caching (.vibe-cache)
 - Semver resolution in milliseconds
 
-### 🔒 **Transparent**
+### 🔒 Transparent
 - Human-readable vibe.json (not package.json)
 - Lockfiles are YAML, not binary
 - Know exactly what's being installed
 
-### 🌐 **Flexible Sources**
+### 🌐 Flexible Sources
 ```json
 {
   "dependencies": [
@@ -84,25 +68,25 @@ vibe install --offline
 }
 ```
 
-### 🥊 **Smart Conflict Resolution**
+### 🥊 Smart Conflict Resolution
 Detects multiple versions of the same package and resolves automatically:
-```bash
+```
 $ vibe install
 ⚠ Multiple versions of lodash detected
   Resolving: keeping lodash@4.17.21 (latest)
   Removing: lodash@4.17.20
 ```
 
-### 📵 **Offline First**
+### 📵 Offline First
 After first install, work completely offline:
 ```bash
 vibe install --offline
 ```
 Uses cached tarballs. No network required.
 
-### 🌳 **Dependency Visualization**
+### 🌳 Dependency Visualization
 See your entire dependency tree:
-```bash
+```
 $ vibe graph
 
 ├─ express@4.18.2
@@ -132,7 +116,8 @@ curl -fsSL https://vibescript.sh/install.sh | bash
 ```
 
 **Windows:**
-```powershell
+```bash
+# PowerShell
 iwr -useb https://vibescript.sh/install.ps1 | iex
 ```
 
@@ -244,7 +229,7 @@ Cache for offline (OfflineManager)
 Write vibe.lock
 ```
 
-Each component is modular and can be used independently.
+Each component is modular and can be used independently. See [ARCHITECTURE.md](./ARCHITECTURE.md).
 
 ## Performance
 
@@ -263,7 +248,7 @@ VibeScript wins on first install through smarter parallelization, and dominates 
 
 When multiple versions of a package are detected, VibeScript auto-resolves:
 
-```bash
+```
 $ vibe install
 ⚠ Conflict: lodash
   Found: 4.17.20, 4.17.21
@@ -296,11 +281,11 @@ Cache survives across projects. Share cache folder with team.
 
 ## Contributing
 
-We love contributions. See [CONTRIBUTING.md](./CONTRIBUTING.md).
+We love contributions. See CONTRIBUTING.md (coming soon).
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+MIT. See LICENSE.
 
 ## Made by
 
@@ -310,8 +295,4 @@ VibeScript is built by people who got tired of npm's verbosity.
 - Ideas? [Discussions](https://github.com/vibescript/vibescript/discussions)
 - Build with us? [PRs welcome](https://github.com/vibescript/vibescript/pulls)
 
----
-
-<p align="center">
-  Made with 🦞 and good vibes
-</p>
+Made with 🦞 and good vibes
